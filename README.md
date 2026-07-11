@@ -18,7 +18,7 @@ npm run build
 
 ## Публикация
 
-Каждый push в ветку `main` запускает workflow GitHub Actions и публикует папку `build` на GitHub Pages:
+Каждый push в ветку `main` запускает проверку и production-сборку, обновляет ветку `gh-pages`, а затем публикует собранный сайт через GitHub Actions:
 
 <https://scorpochabro-solo.github.io/gasparyan/>
 
