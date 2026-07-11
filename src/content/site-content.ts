@@ -2,6 +2,8 @@ export type SectionHref = `#${string}`;
 export type ExternalHref = `https://${string}`;
 export type ContentHref = SectionHref | ExternalHref;
 
+export const doctorPortraitSrc = `${import.meta.env.BASE_URL}images/david-gasparyan.webp`;
+
 export interface ContentLink {
   readonly label: string;
   readonly href: ContentHref;

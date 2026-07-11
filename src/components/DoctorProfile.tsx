@@ -1,4 +1,4 @@
-import siteContent from '../content/site-content';
+import siteContent, { doctorPortraitSrc } from '../content/site-content';
 
 export function DoctorProfile() {
   return (
@@ -15,7 +15,7 @@ export function DoctorProfile() {
           </div>
           <figure className="manifesto-image reveal">
             <img
-              src="/images/david-gasparyan.webp"
+              src={doctorPortraitSrc}
               width="800"
               height="800"
               loading="lazy"

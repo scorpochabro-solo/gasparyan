@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, MapPin, Microscope, Scissors, Search, ShieldCheck } from 'lucide-react';
+import { doctorPortraitSrc } from '../content/site-content';
 
 type HeroProps = {
   onOpenBooking: () => void;
@@ -49,7 +50,7 @@ export function Hero({ onOpenBooking }: HeroProps) {
 
         <figure className="portrait-frame reveal">
           <img
-            src="/images/david-gasparyan.webp"
+            src={doctorPortraitSrc}
             width="800"
             height="800"
             alt="Врач Давид Суренович Гаспарян"

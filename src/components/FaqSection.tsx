@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, Plus } from 'lucide-react';
-import siteContent from '../content/site-content';
+import siteContent, { doctorPortraitSrc } from '../content/site-content';
 
 export function FaqSection() {
   const [openFaqId, setOpenFaqId] = useState<string>(siteContent.faq.items[0].id);
@@ -20,7 +20,7 @@ export function FaqSection() {
             </p>
             <figure className="faq-sticky__mini" aria-hidden="true">
               <img
-                src="/images/david-gasparyan.webp"
+                src={doctorPortraitSrc}
                 width="800"
                 height="800"
                 loading="lazy"

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import siteContent from '../content/site-content';
+import siteContent, { doctorPortraitSrc } from '../content/site-content';
 
 type PatientNeedsProps = {
   onSelectService: (serviceId: string) => void;
@@ -32,7 +32,7 @@ export function PatientNeeds({ onSelectService }: PatientNeedsProps) {
         <aside className="needs-aside reveal" aria-label="О враче">
           <figure className="needs-aside__frame">
             <img
-              src="/images/david-gasparyan.webp"
+              src={doctorPortraitSrc}
               width="800"
               height="800"
               loading="lazy"
