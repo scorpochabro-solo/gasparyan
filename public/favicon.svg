@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Давид Гаспарян</title>
+  <rect width="64" height="64" rx="16" fill="#173d35" />
+  <path
+    d="M18 15v34h9c12 0 20-6.7 20-17S39 15 27 15h-9Z"
+    fill="none"
+    stroke="#f3ecdd"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="3"
+  />
+  <path
+    d="M47 32H33v9"
+    fill="none"
+    stroke="#f3ecdd"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="3"
+  />
+  <circle cx="18" cy="15" r="2.5" fill="#c7775b" />
+</svg>
